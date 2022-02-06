@@ -8,9 +8,10 @@ Done:
 To Do:
 
 - Finish merging the RickDangerous Manual with the wiki.
+- Add topics from the FAQ channel
 - Change header gradient colour to /assets/theme/header.png
-- Create navigation bar
+- Create navigation bar (optional)
 - Add footer
-- Create appealing homepage
+- Create appealing homepage (if it isn't already)
 
 - Learn Jekyll Themes ;)
