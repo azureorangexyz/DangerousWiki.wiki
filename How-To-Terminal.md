@@ -1,9 +1,9 @@
 ### To Do:
-- Enter / leave
-- Directories
+- Linux Directories
 
 ### To Review:
-- Commands
+- Command List
+- Enter / leave
 
 ### Done:
 - 
