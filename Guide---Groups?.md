@@ -6,4 +6,5 @@ e.g.
 - Terminal (incl: how to enter / leave, commands, Linux directories etc.)
 - Emulation Station (incl. runcommand, hotkeys etc. (maybe add games) )
 - Games (incl: change disks, (add games), game manuals)
+- RetroPie (incl: Files / Locations, Multiplayer etc.)
 - ...
