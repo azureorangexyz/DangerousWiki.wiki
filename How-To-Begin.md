@@ -1,11 +1,11 @@
 ### To Do:
-- Download
-- Verify
-- Boot
+-
 
 ### To Review:
 - Flash
 - Display
+- Verify
+- Boot
 
 ### Done:
 - 
