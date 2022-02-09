@@ -1,4 +1,5 @@
 ### To Do:
+- Replace images with better ones (higher resolution / transparent background)
 - Create navigation bar (optional)
 - Understand Jekyll Themes ;)
 
