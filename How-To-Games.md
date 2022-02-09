@@ -1,5 +1,5 @@
 ### To Do:
-- Manuals
+- Game Manuals
 
 ### To Review:
 - Multi-Disk-Games
